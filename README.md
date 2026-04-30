@@ -92,14 +92,6 @@ My day-to-day work sits around Android architecture, Jetpack Compose, Kotlin Mul
   </tr>
 </table>
 
-## Featured Work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [build-brief](https://bb.staticvar.dev) | A small Go CLI that wraps Gradle, stores raw logs, and turns noisy build output into concise summaries for agents and humans. | Go, Gradle, CLI |
-| [vlr-gg](https://github.com/static-var/vlr-gg) | A VALORANT esports app for schedules, results, teams, and player stats. | Kotlin, Compose, MVVM, Retrofit |
-| [tmdb-compose](https://github.com/static-var/tmdb-compose) | A movie and TV discovery app built with Jetpack Compose and The Movie Database API. | Kotlin, Compose, Navigation |
-
 ## Recent Writing
 
 - [Kotlin Coroutines Under the Hood - Dispatchers, Thread Pools, and Work Stealing](https://staticvar.dev/post/kotlin-coroutines-under-the-hood/)
