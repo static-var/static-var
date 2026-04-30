@@ -8,10 +8,6 @@
   <a href="mailto:me@staticvar.dev">Email</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=static-var&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
 ## About
 
 I am a Kotlin-focused Android engineer with 6+ years of experience building mobile products, currently working as a Staff Engineer at Mutual Mobile, a Grid Dynamics company.
