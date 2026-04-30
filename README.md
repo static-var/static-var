@@ -99,7 +99,6 @@ My day-to-day work sits around Android architecture, Jetpack Compose, Kotlin Mul
 
 <p>
   <a href="https://www.linkedin.com/in/shreyanshlodha/">LinkedIn</a> ·
-  <a href="https://github.com/static-var">GitHub</a> ·
   <a href="https://staticvar.dev">staticvar.dev</a> ·
   <a href="https://reads.staticvar.dev">Reading list</a> ·
   <a href="https://nexus.staticvar.dev">Nexus</a>
