@@ -19,6 +19,12 @@ My day-to-day work sits around Android architecture, Jetpack Compose, Kotlin Mul
 - Writing about Kotlin, coroutines, agentic AI, native interop, and JVM internals at [staticvar.dev](https://staticvar.dev/post/)
 - Reach me at [me@staticvar.dev](mailto:me@staticvar.dev)
 
+## What I'm Building
+
+- **[Nearleaf](https://nearleaf.page)**: a calm, simple note app with just one note, plus a drawing board. It syncs with end-to-end encryption across iPhone, iPad, Android, Mac and the web. Built with Kotlin and Compose Multiplatform. [App Store](https://apps.apple.com/app/nearleaf/id6829524900) · [Google Play](https://play.google.com/store/apps/details?id=dev.staticvar.nearleaf) · [Command line](https://nearleaf.page/agents)
+- **[build-brief](https://bb.staticvar.dev)**: turns noisy Gradle output into a short build brief for you and your coding agents.
+- **[Val Esports](https://valesports.app)**: Valorant esports matches, results and match details on Android and iOS.
+
 ## Tech I Work With
 
 <table>
